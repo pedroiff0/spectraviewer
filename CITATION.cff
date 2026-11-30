@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Se este trabalho foi útil, cite-o usando os metadados abaixo."
+title: "Spectraviewer"
+type: software
+authors:
+  - family-names: "Henrique Rocha de Andrade"
+    given-names: "Pedro"
+repository-code: "https://github.com/pedroiff0/spectraviewer"
+license: MIT
+version: "0.1.0"
+date-released: "2026-11-10"
+abstract: "Spectra viewer with lines for GALAH DR4 dataset joint by exact id with GNSC"
